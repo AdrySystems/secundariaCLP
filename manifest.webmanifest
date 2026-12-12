@@ -1,0 +1,39 @@
+{
+  "id": "./",
+  "name": "SCIE CLP • Secundaria Colegio La Paz",
+  "short_name": "SCIE CLP",
+  "description": "SCIE CLP — Sistema de Control de Incidencias Escolares de Secundaria Colegio La Paz",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B1F3A",
+  "theme_color": "#0B1F3A",
+  "lang": "es-MX",
+  "icons": [
+    {
+      "src": "./assets/aistudio/logo_clp_192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/aistudio/logo_clp_192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./assets/aistudio/logo_clp_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/aistudio/logo_clp_512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
